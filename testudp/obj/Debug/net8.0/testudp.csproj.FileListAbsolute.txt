@@ -1,0 +1,14 @@
+C:\D\MyProjects\Quiz2027\testudp\bin\Debug\net8.0\testudp.exe
+C:\D\MyProjects\Quiz2027\testudp\bin\Debug\net8.0\testudp.deps.json
+C:\D\MyProjects\Quiz2027\testudp\bin\Debug\net8.0\testudp.runtimeconfig.json
+C:\D\MyProjects\Quiz2027\testudp\bin\Debug\net8.0\testudp.dll
+C:\D\MyProjects\Quiz2027\testudp\bin\Debug\net8.0\testudp.pdb
+C:\D\MyProjects\Quiz2027\testudp\obj\Debug\net8.0\testudp.GeneratedMSBuildEditorConfig.editorconfig
+C:\D\MyProjects\Quiz2027\testudp\obj\Debug\net8.0\testudp.AssemblyInfoInputs.cache
+C:\D\MyProjects\Quiz2027\testudp\obj\Debug\net8.0\testudp.AssemblyInfo.cs
+C:\D\MyProjects\Quiz2027\testudp\obj\Debug\net8.0\testudp.csproj.CoreCompileInputs.cache
+C:\D\MyProjects\Quiz2027\testudp\obj\Debug\net8.0\testudp.dll
+C:\D\MyProjects\Quiz2027\testudp\obj\Debug\net8.0\refint\testudp.dll
+C:\D\MyProjects\Quiz2027\testudp\obj\Debug\net8.0\testudp.pdb
+C:\D\MyProjects\Quiz2027\testudp\obj\Debug\net8.0\testudp.genruntimeconfig.cache
+C:\D\MyProjects\Quiz2027\testudp\obj\Debug\net8.0\ref\testudp.dll

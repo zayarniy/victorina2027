@@ -1,0 +1,14 @@
+C:\D\MyProjects\Quiz2027\victorina002\bin\Debug\net8.0\victorina002.exe
+C:\D\MyProjects\Quiz2027\victorina002\bin\Debug\net8.0\victorina002.deps.json
+C:\D\MyProjects\Quiz2027\victorina002\bin\Debug\net8.0\victorina002.runtimeconfig.json
+C:\D\MyProjects\Quiz2027\victorina002\bin\Debug\net8.0\victorina002.dll
+C:\D\MyProjects\Quiz2027\victorina002\bin\Debug\net8.0\victorina002.pdb
+C:\D\MyProjects\Quiz2027\victorina002\obj\Debug\net8.0\victorina002.GeneratedMSBuildEditorConfig.editorconfig
+C:\D\MyProjects\Quiz2027\victorina002\obj\Debug\net8.0\victorina002.AssemblyInfoInputs.cache
+C:\D\MyProjects\Quiz2027\victorina002\obj\Debug\net8.0\victorina002.AssemblyInfo.cs
+C:\D\MyProjects\Quiz2027\victorina002\obj\Debug\net8.0\victorina002.csproj.CoreCompileInputs.cache
+C:\D\MyProjects\Quiz2027\victorina002\obj\Debug\net8.0\victorina002.dll
+C:\D\MyProjects\Quiz2027\victorina002\obj\Debug\net8.0\refint\victorina002.dll
+C:\D\MyProjects\Quiz2027\victorina002\obj\Debug\net8.0\victorina002.pdb
+C:\D\MyProjects\Quiz2027\victorina002\obj\Debug\net8.0\victorina002.genruntimeconfig.cache
+C:\D\MyProjects\Quiz2027\victorina002\obj\Debug\net8.0\ref\victorina002.dll
