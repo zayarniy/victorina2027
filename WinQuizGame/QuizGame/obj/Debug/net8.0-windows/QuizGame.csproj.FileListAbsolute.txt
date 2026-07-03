@@ -1,0 +1,112 @@
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\QuizGame.csproj.AssemblyReference.cache
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\QuizGame.GeneratedMSBuildEditorConfig.editorconfig
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\QuizGame.AssemblyInfoInputs.cache
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\QuizGame.AssemblyInfo.cs
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\QuizGame.csproj.CoreCompileInputs.cache
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\QuizGame.sourcelink.json
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Sounds\correct.wav
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Sounds\Fanfare2.wav
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Sounds\player1.wav
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Sounds\player2.wav
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Sounds\player3.wav
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Sounds\start.wav
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Sounds\wrong.wav
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\QuizGame.exe
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\QuizGame.deps.json
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\QuizGame.runtimeconfig.json
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\QuizGame.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\QuizGame.pdb
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\NAudio.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\NAudio.Asio.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\NAudio.Core.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\NAudio.Midi.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\NAudio.Wasapi.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\NAudio.WinForms.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\NAudio.WinMM.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\QuizGame.csproj.Up2Date
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\QuizGame.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\refint\QuizGame.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\QuizGame.pdb
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\QuizGame.genruntimeconfig.cache
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\ref\QuizGame.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\QuizGame.Form1.resources
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\obj\Debug\net8.0-windows\QuizGame.csproj.GenerateResource.cache
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских мультиков\А мне летать охота.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских мультиков\Бабы ежки.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских мультиков\Кабы не  было зимы.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских мультиков\Кот Леопольд - Кручу, кручу, кручу педали кручу.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских мультиков\Крейсер Аврора.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских мультиков\Мама для мамонтенка - Песенка мамонтенка.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских мультиков\Трям! Здравствуйте! - Облака.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Бандитский Петербург - Город, которого нет.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Белое слонце пустыни - Ваше благородие.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Гардемарины, вперед! - Как жизнь без весны.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Гардемарины, вперед! - Не вешать нос!.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Гостья из будущего.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Д'Артаньян и три мушкетёра - Когда твой друг в крови.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Если б я был султан.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Жестокий романс - Так вперед за цыганской звездой.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Земля Санникова - Есть только миг.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Ирония судьбы или с лёгким паром - Мне нравится.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Лесная сказка - Проскакал по городу олень.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Мэри Поппинс, до свидания! - Ветер перемен.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Мэри Поппинс, до свидания! - Непогода.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Офицеры.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Песенка о шпаге.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Песня Остапа.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Приключения Буратино - Какое небо голубое.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Из советских фильмов\Разговор со счастьем.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Компьютерные игры\Bioshock Main Theme (The Ocean On His Shoulders) - Garry Schyman (Bioshock).mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Компьютерные игры\Duke Nukem.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Компьютерные игры\GTA_4.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Компьютерные игры\Mass Effect.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Компьютерные игры\Quake3.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Компьютерные игры\Sireous Sam.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Компьютерные игры\Unreal Tournament 99(Menu).mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Компьютерные игры\Warcraft 2.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Компьютерные игры\Warcraft 3 - Arrival at Kalimdor.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Песни про коней\Выйду ночью в поле с конем.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Песни про коней\Далеко на лугу.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Песни про коней\Есаул_Газманов.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Песни про коней\Кони привиредливые_Высоцкий.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Песни про коней\Любэ - Конь.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Песни про коней\Найк Борзов-Лошадка.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Песни про коней\Облака, белогривые лошадки.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Песни про коней\Пони бегает по кругу_Никитины.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Песни про коней\Рыжий конь_Боярский.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Песни про коней\Три белых коня_минус.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Песни про коней\Ходят кони над рекою - Народная.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к мультфильмам\Аладин - Арабская ночь.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к мультфильмам\Король лев.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к мультфильмам\Мадагаскар.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к мультфильмам\Наруто.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к мультфильмам\Розовая пантера.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к мультфильмам\Русалочка - Under the Sea.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к мультфильмам\Симпсоны.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к мультфильмам\Утиные истории.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к мультфильмам\Чип и Дейл.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к мультфильмам\Шрек.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Беовульф.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Бондиана.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Бригада.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Вера Брежнева - Любовь в большом городе.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Властелин колец 1.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Звездные войны.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Индиана Джонс.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Линкин Парк - Сумерки (Leave out All the Rest).mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Назад в будущее.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Охотники за приведениями.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Пираты Карибского моря.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Сeline Dion - my heart will go on.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Терминатор.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Тихоокенский рубеж.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Саундтреки к фильмам\Убить Билла.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Хиты 2013\Винтаж - Знак Водолея.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Хиты 2013\Дафт Панк - Гет Лаки.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Хиты 2013\Девид Гетта - Плей Хард.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Хиты 2013\Маинд Вотекс - Элайв.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Хиты 2013\Нюша - Объединение.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Хиты 2013\Потап и Настя - Все пучком.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Хиты 2013\Риана - Даиманд.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Хиты 2013\Уил Ай М и Бритни Спирс - Скрин энд Шаут.mp3
+F:\xampp\htdocs\victorina2027\WinQuizGame\QuizGame\bin\Debug\net8.0-windows\Music\Хиты 2013\Эвейси и Элоу Блек - Вэйк ми ап.mp3

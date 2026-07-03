@@ -1,0 +1,15 @@
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\bin\Debug\net8.0-windows\ButtonMonitor.exe
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\bin\Debug\net8.0-windows\ButtonMonitor.deps.json
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\bin\Debug\net8.0-windows\ButtonMonitor.runtimeconfig.json
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\bin\Debug\net8.0-windows\ButtonMonitor.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\bin\Debug\net8.0-windows\ButtonMonitor.pdb
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\obj\Debug\net8.0-windows\ButtonMonitor.GeneratedMSBuildEditorConfig.editorconfig
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\obj\Debug\net8.0-windows\ButtonMonitor.AssemblyInfoInputs.cache
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\obj\Debug\net8.0-windows\ButtonMonitor.AssemblyInfo.cs
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\obj\Debug\net8.0-windows\ButtonMonitor.csproj.CoreCompileInputs.cache
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\obj\Debug\net8.0-windows\ButtonMonitor.sourcelink.json
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\obj\Debug\net8.0-windows\ButtonMonitor.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\obj\Debug\net8.0-windows\refint\ButtonMonitor.dll
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\obj\Debug\net8.0-windows\ButtonMonitor.pdb
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\obj\Debug\net8.0-windows\ButtonMonitor.genruntimeconfig.cache
+F:\xampp\htdocs\victorina2027\WinQuizGame\ButtonMonitor\obj\Debug\net8.0-windows\ref\ButtonMonitor.dll

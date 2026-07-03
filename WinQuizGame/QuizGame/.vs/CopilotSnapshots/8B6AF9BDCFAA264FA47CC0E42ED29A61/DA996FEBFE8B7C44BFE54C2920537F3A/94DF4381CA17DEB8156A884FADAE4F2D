@@ -1,0 +1,270 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.IO;
+using System.Linq;
+using System.Windows.Forms;
+using QuizGame.Models;
+using QuizGame.Services;
+
+namespace QuizGame
+{
+    public partial class Form1 : Form
+    {
+        private PlayerManager _playerManager;
+        private MusicPlayer _musicPlayer;
+        private UdpListener _udpListener;
+        private GameSettings _settings;
+        private List<string> _musicFiles;
+        private string _selectedCategory;
+
+        private Button _btnStartRound;
+        private Button _btnPause;
+        private Button _btnStop;
+        private Button _btnRandom;
+        private Label _lblStatus;
+        private Label _lblTimer;
+        private Label _lblWinner;
+        private Label _lblCategoryInfo;
+        private ListBox _lstCategories;
+        private Button _btnYes;
+        private Button _btnNo;
+        private Panel _playerPanel;
+        private Timer _countdownTimer;
+        private Timer _heartbeatTimer;
+        private int _countdownValue;
+        private bool _isRoundActive;
+        private bool _isAnswering;
+
+        public Form1()
+        {
+            InitializeComponent();
+            InitializeGame();
+        }
+
+        private void InitializeComponent()
+        {
+            this.Text = "🎵 Угадай мелодию";
+            this.Size = new Size(1600, 900);
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.BackColor = Color.FromArgb(30, 30, 45);
+
+            // Здесь полный код формы (из предыдущего ответа)
+            // Для краткости - основные элементы
+            _lblStatus = new Label
+            {
+                Text = "🎵 ГОТОВ К ИГРЕ",
+                ForeColor = Color.White,
+                Font = new Font("Arial", 24, FontStyle.Bold),
+                Dock = DockStyle.Top,
+                Height = 60,
+                TextAlign = ContentAlignment.MiddleCenter
+            };
+            this.Controls.Add(_lblStatus);
+
+            // Добавьте остальные элементы управления по аналогии
+            // (см. предыдущий ответ с полным кодом MainForm)
+            _lstCategories = new ListBox
+            {
+                Dock = DockStyle.Top,
+                Height = 300,
+                BackColor = Color.FromArgb(50, 50, 70),
+                ForeColor = Color.White,
+                Font = new Font("Arial", 12),
+                BorderStyle = BorderStyle.None
+            };
+            _lstCategories.SelectedIndexChanged += CategorySelected; // ← Важно!
+
+            // ===== 1. СНАЧАЛА создаём ВСЕ элементы управления =====
+
+            // --- Настройка формы ---
+            this.Text = "🎵 Угадай мелодию";
+            this.Size = new Size(1600, 900);
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.BackColor = Color.FromArgb(30, 30, 45);
+
+            // --- Создаём ListBox (категории) ---
+            _lstCategories = new ListBox
+            {
+                Location = new Point(20, 60),
+                Size = new Size(300, 500),
+                BackColor = Color.FromArgb(50, 50, 70),
+                ForeColor = Color.White,
+                Font = new Font("Arial", 12),
+                BorderStyle = BorderStyle.None
+            };
+            // Пока НЕ подписываемся на событие!
+            this.Controls.Add(_lstCategories);
+
+            // --- Создаём Label (информация о категории) ---
+            _lblCategoryInfo = new Label
+            {
+                Location = new Point(20, 570),
+                Size = new Size(300, 40),
+                ForeColor = Color.LightGray,
+                Font = new Font("Arial", 10),
+                Text = "Выберите тему"
+            };
+            this.Controls.Add(_lblCategoryInfo);  // ← Теперь он существует!
+
+            // --- Создаём Label (статус) ---
+            _lblStatus = new Label
+            {
+                Location = new Point(350, 100),
+                Size = new Size(800, 60),
+                ForeColor = Color.White,
+                Font = new Font("Arial", 24, FontStyle.Bold),
+                Text = "🎵 ГОТОВ К ИГРЕ",
+                TextAlign = ContentAlignment.MiddleCenter
+            };
+            this.Controls.Add(_lblStatus);
+
+            // --- Создаём Button (старт) ---
+            _btnStartRound = new Button
+            {
+                Location = new Point(350, 200),
+                Size = new Size(200, 50),
+                FlatStyle = FlatStyle.Flat,
+                BackColor = Color.FromArgb(0, 200, 0),
+                ForeColor = Color.White,
+                Font = new Font("Arial", 14, FontStyle.Bold),
+                Text = "▶ НАЧАТЬ РАУНД",
+                Enabled = false
+            };
+            this.Controls.Add(_btnStartRound);
+
+            // ===== 2. ТЕПЕРЬ подписываемся на события =====
+            _lstCategories.SelectedIndexChanged += CategorySelected;
+            _btnStartRound.Click += BtnStartRound_Click;
+
+            // ===== 3. ТЕПЕРЬ загружаем категории =====
+            LoadCategories();
+            // Добавляем на форму
+            this.Controls.Add(_lstCategories);
+        }
+
+        private void CategorySelected(object? sender, EventArgs e)
+        {
+            // 1. Проверяем, что в списке что-то выбрано
+            if (_lstCategories.SelectedItem == null)
+                return;
+
+            // 2. Получаем имя выбранной категории
+            _selectedCategory = _lstCategories.SelectedItem.ToString();
+
+            // 3. Формируем путь к папке с музыкой
+            string musicPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Music", _selectedCategory);
+
+            // 4. Проверяем, существует ли папка
+            if (!Directory.Exists(musicPath))
+            {
+                _lblCategoryInfo.Text = $"❌ Папка '{_selectedCategory}' не найдена!";
+                _musicFiles = new List<string>();
+                return;
+            }
+
+            // 5. Сканируем MP3 файлы
+            _musicFiles = Directory.GetFiles(musicPath, "*.mp3").ToList();
+
+            // 6. Добавляем поддержку других форматов (опционально)
+            _musicFiles.AddRange(Directory.GetFiles(musicPath, "*.wav"));
+            _musicFiles.AddRange(Directory.GetFiles(musicPath, "*.flac"));
+
+            // 7. Обновляем информацию на форме
+            _lblCategoryInfo.Text = $"🎵 {_selectedCategory} ({_musicFiles.Count} песен)";
+
+            // 8. Активируем кнопку "Начать раунд", если есть песни
+            if (_btnStartRound != null)
+            {
+                _btnStartRound.Enabled = _musicFiles.Count > 0;
+                if (_musicFiles.Count == 0)
+                {
+                    _lblCategoryInfo.Text += " ⚠️ Нет MP3 файлов!";
+                }
+            }
+
+            // 9. Логируем в консоль (для отладки)
+            Console.WriteLine($"📁 Выбрана категория: {_selectedCategory}");
+            Console.WriteLine($"📄 Найдено файлов: {_musicFiles.Count}");
+        }
+
+        private void InitializeGame()
+        {
+            _settings = new GameSettings();
+            _playerManager = new PlayerManager(_settings.PlayerCount);
+            _musicPlayer = new MusicPlayer();
+            _udpListener = new UdpListener(_settings.UdpPort);
+            _udpListener.OnPress += OnButtonPress;
+            _udpListener.Start();
+
+            _countdownTimer = new Timer { Interval = 1000 };
+            _countdownTimer.Tick += CountdownTimer_Tick;
+            _heartbeatTimer = new Timer { Interval = 2000 };
+            _heartbeatTimer.Tick += HeartbeatTimer_Tick;
+            _heartbeatTimer.Start();
+
+            LoadCategories();
+        }
+
+        private void LoadCategories()
+        {
+            var musicPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Music");
+            if (!Directory.Exists(musicPath))
+            {
+                Directory.CreateDirectory(musicPath);
+            }
+
+            var categories = Directory.GetDirectories(musicPath).Select(Path.GetFileName).ToList();
+            _lstCategories.Items.Clear();
+            foreach (var cat in categories)
+            {
+                _lstCategories.Items.Add(cat);
+            }
+        }
+
+        // Added missing event handler for Start button
+        private void BtnStartRound_Click(object? sender, EventArgs e)
+        {
+            // Guard: ensure category and files are loaded
+            if (_isRoundActive)
+                return;
+
+            if (_musicFiles == null || _musicFiles.Count == 0)
+            {
+                MessageBox.Show("No songs available in the selected category.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            _isRoundActive = true;
+            _lblStatus.Text = "▶ Раунд начат";
+
+            // TODO: start playback / countdown logic here
+            // Example: start countdown timer
+            _countdownValue = 30; // default round length
+            _lblTimer?.Invoke(new Action(() => { if (_lblTimer != null) _lblTimer.Text = _countdownValue.ToString(); }));
+            _countdownTimer?.Start();
+        }
+
+        private void OnButtonPress(string mac, ulong pressTime)
+        {
+            // Обработка нажатия
+        }
+
+        private void CountdownTimer_Tick(object sender, EventArgs e)
+        {
+            // Обратный отсчёт
+        }
+
+        private void HeartbeatTimer_Tick(object sender, EventArgs e)
+        {
+            // Heartbeat
+        }
+
+        protected override void OnFormClosing(FormClosingEventArgs e)
+        {
+            base.OnFormClosing(e);
+            _udpListener?.Dispose();
+            _musicPlayer?.Dispose();
+        }
+    }
+}

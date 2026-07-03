@@ -1,0 +1,5 @@
+F:\xampp\htdocs\victorina2027\WinQuizGame\SimpleButtonMonitor\obj\Debug\net8.0-windows\SimpleButtonMonitor.GeneratedMSBuildEditorConfig.editorconfig
+F:\xampp\htdocs\victorina2027\WinQuizGame\SimpleButtonMonitor\obj\Debug\net8.0-windows\SimpleButtonMonitor.AssemblyInfoInputs.cache
+F:\xampp\htdocs\victorina2027\WinQuizGame\SimpleButtonMonitor\obj\Debug\net8.0-windows\SimpleButtonMonitor.AssemblyInfo.cs
+F:\xampp\htdocs\victorina2027\WinQuizGame\SimpleButtonMonitor\obj\Debug\net8.0-windows\SimpleButtonMonitor.csproj.CoreCompileInputs.cache
+F:\xampp\htdocs\victorina2027\WinQuizGame\SimpleButtonMonitor\obj\Debug\net8.0-windows\SimpleButtonMonitor.sourcelink.json

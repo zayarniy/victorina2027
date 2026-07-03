@@ -1,0 +1,15 @@
+F:\xampp\htdocs\victorina2027\victorina003\bin\Debug\net10.0\victorina003.exe
+F:\xampp\htdocs\victorina2027\victorina003\bin\Debug\net10.0\victorina003.deps.json
+F:\xampp\htdocs\victorina2027\victorina003\bin\Debug\net10.0\victorina003.runtimeconfig.json
+F:\xampp\htdocs\victorina2027\victorina003\bin\Debug\net10.0\victorina003.dll
+F:\xampp\htdocs\victorina2027\victorina003\bin\Debug\net10.0\victorina003.pdb
+F:\xampp\htdocs\victorina2027\victorina003\obj\Debug\net10.0\victorina003.GeneratedMSBuildEditorConfig.editorconfig
+F:\xampp\htdocs\victorina2027\victorina003\obj\Debug\net10.0\victorina003.AssemblyInfoInputs.cache
+F:\xampp\htdocs\victorina2027\victorina003\obj\Debug\net10.0\victorina003.AssemblyInfo.cs
+F:\xampp\htdocs\victorina2027\victorina003\obj\Debug\net10.0\victorina003.csproj.CoreCompileInputs.cache
+F:\xampp\htdocs\victorina2027\victorina003\obj\Debug\net10.0\victorina003.sourcelink.json
+F:\xampp\htdocs\victorina2027\victorina003\obj\Debug\net10.0\victorina003.dll
+F:\xampp\htdocs\victorina2027\victorina003\obj\Debug\net10.0\refint\victorina003.dll
+F:\xampp\htdocs\victorina2027\victorina003\obj\Debug\net10.0\victorina003.pdb
+F:\xampp\htdocs\victorina2027\victorina003\obj\Debug\net10.0\victorina003.genruntimeconfig.cache
+F:\xampp\htdocs\victorina2027\victorina003\obj\Debug\net10.0\ref\victorina003.dll
